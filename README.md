@@ -117,6 +117,27 @@ All application-layer contributors build strictly on top of the existing HAL/MCA
 
 ---
 
-## Status
+## Repository Hygiene
 
-🚧 Work in progress — graduation project, developed as part of the Mechatronics & Robotics Engineering program at E-JUST.
+This repo tracks only source, headers, and documentation. IDE and build-generated files — `.settings/`, `.cproject`, `.project`, `Debug/`, `Release/` — are intentionally excluded via `.gitignore` and were removed from version control after initial setup using:
+
+```powershell
+git rm -r --cached .settings
+git rm -r --cached Debug
+git rm -r --cached Release
+git rm --cached .cproject
+git rm --cached .project
+```
+
+These files are still generated locally by Eclipse as needed — they're just no longer tracked or pushed. If you pull and notice them missing from the repo listing, that's expected; your local Eclipse project will regenerate them automatically when you build.
+
+---
+
+## Contributors
+
+- **Omar Desoky** — EEPROM/I2C driver, waypoint state machine — [@desoky5](https://github.com/desoky5)
+- **Mohamed Barakat** — Servo (PWM) + Stepper drivers
+- **Mahmoud Essam** — Application-layer UI (keypad handling, LCD flow)
+- **Mina Samer** — Application-layer UI (mode control)
+
+*Graduation project — ITI Embedded Systems with AVR summer Training.*
