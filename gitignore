@@ -1,0 +1,90 @@
+# =========================================================
+# .gitignore — atmega32-teach-playback-robotic-arm
+# Keeps only source (.c/.h) and project documentation tracked.
+# Ignores all build artifacts, IDE/editor files, and OS junk.
+# =========================================================
+
+# ---------- Build outputs ----------
+Debug/
+Release/
+build/
+*.elf
+*.hex
+*.eep
+*.map
+*.o
+*.obj
+*.lss
+*.lst
+*.d
+*.a
+*.bin
+*.srec
+*.i
+*.s
+*.dep
+
+# ---------- Eclipse (CDT / AVR plugin) ----------
+.metadata/
+.settings/
+.cproject
+.project
+.launch
+*.launch
+Debug@*
+Release@*
+
+# ---------- Atmel Studio / Microchip Studio ----------
+*.atsln
+*.atsuo
+*.cyproj
+*.componentinfo.xml
+Debug_*/
+Release_*/
+
+# ---------- Microchip / AVR toolchain intermediates ----------
+*.eeprom
+*.fuse
+*.lock
+*.lfuse
+*.hfuse
+*.efuse
+*.log
+
+# ---------- SimulIDE ----------
+*.simu.autosave
+*.simu.bak
+
+# ---------- Proteus (if used for schematic/simulation) ----------
+*.pdsprj~
+*.DSN~
+*.dbk
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---------- Editor / IDE (general) ----------
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+
+# ---------- OneDrive / Windows sync artifacts ----------
+*.tmp
+~$*
+
+# ---------- Archives (avoid accidental binary blobs) ----------
+*.zip
+*.rar
+*.7z
+
+# ---------- Keep exceptions ----------
+# (Explicitly re-include files that might otherwise be caught above)
+!README.md
+!.gitignore
+!.gitattributes
+!docs/**/*.md
