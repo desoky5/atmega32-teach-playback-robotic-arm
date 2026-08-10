@@ -55,7 +55,7 @@ u8 HKPD_u8GetPressedKey(const u8 KeyMap[KPD_ROWS][KPD_COLS])
                 if(MDIO_u8GETPinVal(KPD_ROW_PORT, row) == DIO_LOW)
                 {
                     /* Wait until the user releases the key */
-                    while(MDIO_u8GETPinVal(KPD_ROW_PORT, row) == DIO_LOW);
+                   // while(MDIO_u8GETPinVal(KPD_ROW_PORT, row) == DIO_LOW);
 
                     /* Restore the current column to HIGH */
                     MDIO_vSetPinVal(KPD_COL_PORT, col, DIO_HIGH);
