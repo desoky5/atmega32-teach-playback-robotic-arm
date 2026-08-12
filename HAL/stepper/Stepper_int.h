@@ -5,22 +5,19 @@
  *      Author: Omar Desoky
  */
 
-#ifndef HAL_STEPPER_STEPPER_INT_H
-#define HAL_STEPPER_STEPPER_INT_H
-
 #define STEPPER_PORT1 DIO_PORTD
 #define STEPPER_PORT2 DIO_PORTC
 
-#define STEPPER_PINK DIO_PIN0
-#define STEPPER_BLUE DIO_PIN1
+#define STEPPER_PINK DIO_PIN1
+#define STEPPER_BLUE DIO_PIN0
 #define STEPPER_YELLOW DIO_PIN2
 #define STEPPER_ORANGE DIO_PIN3
+
 
 void HSTEPPER_vInit();
 
 void HSTEPPER_vRotateCW(f64 A_f64StepDelay);
 void HSTEPPER_vRotateCCW(f64 A_f64StepDelay);
 
-void HSTEPPER_vStop();
 
-#endif /*HAL_STEPPER_STEPPER_INT_H*/
+void HSTEPPER_vStop();
