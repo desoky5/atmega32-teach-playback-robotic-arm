@@ -7,7 +7,7 @@
 
 #include "../../LIB/STD_TYPES.h"
 #include "../../MCAL/DIO/DIO_int.h"
-#include "STEPPER_int.h"
+#include "Stepper_int.h"
 #include <util/delay.h>
 
 
