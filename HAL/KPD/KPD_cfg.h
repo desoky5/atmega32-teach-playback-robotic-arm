@@ -3,8 +3,8 @@
 #define HAL_KPD_KPD_CFG_H_
 
 
-#define KPD_COL_PORT   DIO_PORTD
-#define KPD_ROW_PORT   DIO_PORTD
+#define KPD_COL_PORT   DIO_PORTA
+#define KPD_ROW_PORT   DIO_PORTA
 
 /* Column pins */
 #define COL_INIT       DIO_PIN0
